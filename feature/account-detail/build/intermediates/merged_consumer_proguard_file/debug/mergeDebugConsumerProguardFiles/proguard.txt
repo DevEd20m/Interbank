@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModel

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.auth.presentation.LoginReducerTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:26:13.909Z" hostname="NTTD-YHFY9JHY0M" time="0.003">
+  <properties/>
+  <testcase name="SetFieldError can set null values" classname="com.example.interbank.feature.auth.presentation.LoginReducerTest" time="0.002"/>
+  <testcase name="SetCredentials updates username and password" classname="com.example.interbank.feature.auth.presentation.LoginReducerTest" time="0.0"/>
+  <testcase name="SetError sets errorMessage and sets isLoading false" classname="com.example.interbank.feature.auth.presentation.LoginReducerTest" time="0.0"/>
+  <testcase name="SetCredentials clears errorMessage" classname="com.example.interbank.feature.auth.presentation.LoginReducerTest" time="0.0"/>
+  <testcase name="SetLoading true sets isLoading true" classname="com.example.interbank.feature.auth.presentation.LoginReducerTest" time="0.001"/>
+  <testcase name="reducer is deterministic - same inputs produce same output" classname="com.example.interbank.feature.auth.presentation.LoginReducerTest" time="0.0"/>
+  <testcase name="SetFieldError sets usernameError and passwordError" classname="com.example.interbank.feature.auth.presentation.LoginReducerTest" time="0.0"/>
+  <testcase name="ClearErrors clears all error fields" classname="com.example.interbank.feature.auth.presentation.LoginReducerTest" time="0.0"/>
+  <testcase name="SetLoading false sets isLoading false" classname="com.example.interbank.feature.auth.presentation.LoginReducerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

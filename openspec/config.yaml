@@ -1,0 +1,14 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Kotlin, Android, Jetpack Compose
+  Architecture: Multi-module by features with explicit Clean Architecture inside each feature
+  Presentation pattern: MVI, not classic MVVM
+  Dependency injection: Hilt
+  Layers per feature: presentation, domain, data
+  Shared modules: core:common, core:ui, core:designsystem, core:navigation, core:testing
+  Quality: clean code, SOLID, reusable composables, explicit and clear naming
+  Testing: minimum coverage 80%, all critical logic must be testable
+  Security: ProGuard/R8 is mandatory, DexGuard integration required if environment allows execution
+  Goal: interview-ready banking challenge
+  Prefer pragmatic implementation, but enforce architecture and quality gates

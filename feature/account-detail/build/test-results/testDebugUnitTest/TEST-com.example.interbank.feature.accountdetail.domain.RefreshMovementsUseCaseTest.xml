@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.accountdetail.domain.RefreshMovementsUseCaseTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:39:37.036Z" hostname="NTTD-YHFY9JHY0M" time="0.013">
+  <properties/>
+  <testcase name="invoke propagates Success result" classname="com.example.interbank.feature.accountdetail.domain.RefreshMovementsUseCaseTest" time="0.004"/>
+  <testcase name="invoke delegates to repository refreshMovements" classname="com.example.interbank.feature.accountdetail.domain.RefreshMovementsUseCaseTest" time="0.005"/>
+  <testcase name="invoke propagates Error result" classname="com.example.interbank.feature.accountdetail.domain.RefreshMovementsUseCaseTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

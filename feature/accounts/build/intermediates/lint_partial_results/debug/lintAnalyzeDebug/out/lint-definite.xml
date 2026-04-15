@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.11.2" type="incidents">
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:feature:accounts*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/interbank/feature/accounts/presentation/AccountsScreen.kt"
+            line="218"
+            column="20"
+            startOffset="8369"
+            endLine="218"
+            endColumn="51"
+            endOffset="8400"/>
+    </incident>
+
+</incidents>

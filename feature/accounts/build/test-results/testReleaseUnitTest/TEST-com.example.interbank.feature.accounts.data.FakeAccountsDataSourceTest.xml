@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.accounts.data.FakeAccountsDataSourceTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:07:00.438Z" hostname="NTTD-YHFY9JHY0M" time="0.997">
+  <properties/>
+  <testcase name="all accounts have non-empty required fields" classname="com.example.interbank.feature.accounts.data.FakeAccountsDataSourceTest" time="0.778"/>
+  <testcase name="getAccounts returns Success with 5 accounts" classname="com.example.interbank.feature.accounts.data.FakeAccountsDataSourceTest" time="0.002"/>
+  <testcase name="getAccounts includes account with low positive balance" classname="com.example.interbank.feature.accounts.data.FakeAccountsDataSourceTest" time="0.069"/>
+  <testcase name="refreshAccounts returns same 5 accounts as getAccounts" classname="com.example.interbank.feature.accounts.data.FakeAccountsDataSourceTest" time="0.002"/>
+  <testcase name="getAccounts includes accounts with different currencies" classname="com.example.interbank.feature.accounts.data.FakeAccountsDataSourceTest" time="0.01"/>
+  <testcase name="getAccounts includes account with negative balance" classname="com.example.interbank.feature.accounts.data.FakeAccountsDataSourceTest" time="0.004"/>
+  <testcase name="getAccounts includes account with high positive balance" classname="com.example.interbank.feature.accounts.data.FakeAccountsDataSourceTest" time="0.005"/>
+  <testcase name="getAccounts includes account with zero balance" classname="com.example.interbank.feature.accounts.data.FakeAccountsDataSourceTest" time="0.028"/>
+  <testcase name="all account IDs are unique" classname="com.example.interbank.feature.accounts.data.FakeAccountsDataSourceTest" time="0.097"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

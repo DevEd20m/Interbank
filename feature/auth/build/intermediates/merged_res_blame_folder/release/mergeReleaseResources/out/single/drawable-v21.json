@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.example.interbank.feature.auth-release-47:/drawable-v21/notification_action_background.xml",
+        "source": "com.example.interbank.feature.auth-core-1.17.0-39:/drawable-v21/notification_action_background.xml"
+    }
+]

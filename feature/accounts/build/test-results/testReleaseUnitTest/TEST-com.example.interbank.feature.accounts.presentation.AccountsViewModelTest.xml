@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:07:06.904Z" hostname="NTTD-YHFY9JHY0M" time="1.001">
+  <properties/>
+  <testcase name="LoadAccounts failure shows initial load error dialog config" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.102"/>
+  <testcase name="RefreshAccounts is ignored while isLoading is true" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.089"/>
+  <testcase name="validateSession - expired session does NOT call recordActivity" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.134"/>
+  <testcase name="LoadAccounts success sets accounts in state" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.063"/>
+  <testcase name="SelectAccount emits NavigateToDetail effect with correct account" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.106"/>
+  <testcase name="RetryLoad clears error dialog and re-dispatches LoadAccounts" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.058"/>
+  <testcase name="validateSession - expired session emits NavigateToLogin effect" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.104"/>
+  <testcase name="RefreshAccounts success updates account list" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.02"/>
+  <testcase name="DismissError clears error dialog state" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.186"/>
+  <testcase name="validateSession - valid session records activity and dispatches LoadAccounts" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.061"/>
+  <testcase name="RefreshAccounts failure shows refresh error dialog config" classname="com.example.interbank.feature.accounts.presentation.AccountsViewModelTest" time="0.056"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

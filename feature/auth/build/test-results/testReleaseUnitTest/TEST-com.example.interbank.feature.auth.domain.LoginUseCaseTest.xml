@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.auth.domain.LoginUseCaseTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:27:13.683Z" hostname="NTTD-YHFY9JHY0M" time="3.504">
+  <properties/>
+  <testcase name="returns Error when username is only whitespace" classname="com.example.interbank.feature.auth.domain.LoginUseCaseTest" time="3.16"/>
+  <testcase name="delegates to repository when both fields are non-blank" classname="com.example.interbank.feature.auth.domain.LoginUseCaseTest" time="0.149"/>
+  <testcase name="propagates Success result from repository" classname="com.example.interbank.feature.auth.domain.LoginUseCaseTest" time="0.009"/>
+  <testcase name="propagates Error result from repository" classname="com.example.interbank.feature.auth.domain.LoginUseCaseTest" time="0.1"/>
+  <testcase name="returns Error when username is blank" classname="com.example.interbank.feature.auth.domain.LoginUseCaseTest" time="0.017"/>
+  <testcase name="returns Error when password is blank" classname="com.example.interbank.feature.auth.domain.LoginUseCaseTest" time="0.063"/>
+  <testcase name="returns Error when both fields are blank" classname="com.example.interbank.feature.auth.domain.LoginUseCaseTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/Users/jpradoas/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.17/e3c251a39dc90badaf71c83427ba46840f219d8d/byte-buddy-agent-1.14.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

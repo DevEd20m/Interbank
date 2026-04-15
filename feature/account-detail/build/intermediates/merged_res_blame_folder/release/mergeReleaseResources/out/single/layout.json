@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.interbank.feature.accountdetail.account-detail-release-47:/layout/notification_template_part_chronometer.xml",
+        "source": "com.example.interbank.feature.accountdetail.account-detail-core-1.17.0-39:/layout/notification_template_part_chronometer.xml"
+    },
+    {
+        "merged": "com.example.interbank.feature.accountdetail.account-detail-release-47:/layout/ime_base_split_test_activity.xml",
+        "source": "com.example.interbank.feature.accountdetail.account-detail-core-1.17.0-39:/layout/ime_base_split_test_activity.xml"
+    },
+    {
+        "merged": "com.example.interbank.feature.accountdetail.account-detail-release-47:/layout/ime_secondary_split_test_activity.xml",
+        "source": "com.example.interbank.feature.accountdetail.account-detail-core-1.17.0-39:/layout/ime_secondary_split_test_activity.xml"
+    },
+    {
+        "merged": "com.example.interbank.feature.accountdetail.account-detail-release-47:/layout/notification_template_part_time.xml",
+        "source": "com.example.interbank.feature.accountdetail.account-detail-core-1.17.0-39:/layout/notification_template_part_time.xml"
+    },
+    {
+        "merged": "com.example.interbank.feature.accountdetail.account-detail-release-47:/layout/custom_dialog.xml",
+        "source": "com.example.interbank.feature.accountdetail.account-detail-core-1.17.0-39:/layout/custom_dialog.xml"
+    }
+]

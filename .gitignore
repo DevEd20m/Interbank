@@ -1,0 +1,91 @@
+# ============================================================
+# Android / Kotlin / Gradle .gitignore
+# ============================================================
+
+# ----- Gradle / build outputs -----
+.gradle/
+**/.gradle/
+build/
+**/build/
+out/
+**/out/
+
+# ----- Android Studio / IntelliJ IDEA -----
+*.iml
+.idea/
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+# Keep run configurations in version control (optional — remove if not wanted)
+# !.idea/runConfigurations/
+
+# ----- Local / machine-specific -----
+local.properties
+
+# ----- macOS -----
+.DS_Store
+**/.DS_Store
+._*
+
+# ----- Kotlin compiled output -----
+*.class
+*.kotlin_module
+
+# ----- Android release / signing -----
+*.keystore
+*.jks
+*.pem
+*.p12
+release/
+keystore.properties
+
+# ----- ProGuard / R8 mappings (generated per-build, not committed) -----
+# mapping.txt is produced per-build; commit intentionally only if needed for deobfuscation
+/app/proguard/
+*.map
+
+# ----- Native build -----
+.externalNativeBuild/
+**/.externalNativeBuild/
+.cxx/
+**/.cxx/
+
+# ----- Captures (profiler / memory heap dumps) -----
+captures/
+*.hprof
+
+# ----- Test results (generated, not source) -----
+**/test-results/
+**/jacoco/
+**/coverage/
+
+# ----- Lint -----
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+**/lint-results*.xml
+**/lint-report*.html
+
+# ----- IDEs / editors -----
+*.swp
+*.swo
+*~
+.vscode/
+.fleet/
+
+# ----- Logs / temp -----
+*.log
+*.tmp
+
+# ----- Dependency lock (optional — remove if using dependency locking) -----
+# gradle.lockfile
+
+# ============================================================
+# Keep these intentionally
+# ============================================================
+# gradlew            → platform shell script (plain text, safe to commit)
+# gradlew.bat        → platform batch script (plain text, safe to commit)
+# gradle-wrapper.jar → wrapper binary required for reproducible CI/local builds
+# gradle-wrapper.properties → specifies Gradle version, must be committed
+# gradle/libs.versions.toml → version catalog, must be committed
+# ============================================================

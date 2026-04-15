@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.auth.presentation.LoginViewModelTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:26:13.918Z" hostname="NTTD-YHFY9JHY0M" time="0.126">
+  <properties/>
+  <testcase name="Submit with valid credentials sets loading then emits NavigateToAccounts" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.083"/>
+  <testcase name="UpdateUsername clears existing errorMessage" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.008"/>
+  <testcase name="UpdateUsername allows all valid chars" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.001"/>
+  <testcase name="UpdateUsername filters unsupported special characters" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.001"/>
+  <testcase name="Submit with invalid credentials sets errorMessage and clears loading" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.004"/>
+  <testcase name="UpdatePassword filters unsupported chars" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.001"/>
+  <testcase name="UpdateUsername filters emojis" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.001"/>
+  <testcase name="Submit success calls sessionManager startSession" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.014"/>
+  <testcase name="Submit success clears isLoading after navigation" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.004"/>
+  <testcase name="UpdatePassword filters emojis" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.001"/>
+  <testcase name="ClearErrors clears errorMessage" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.004"/>
+  <testcase name="Submit does NOT call sessionManager on failure" classname="com.example.interbank.feature.auth.presentation.LoginViewModelTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

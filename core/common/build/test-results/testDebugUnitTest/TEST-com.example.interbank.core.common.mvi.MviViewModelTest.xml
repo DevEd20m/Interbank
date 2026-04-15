@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.core.common.mvi.MviViewModelTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-04-15T01:32:26.911Z" hostname="NTTD-YHFY9JHY0M" time="0.342">
+  <properties/>
+  <testcase name="multiple intents produce correct state sequence" classname="com.example.interbank.core.common.mvi.MviViewModelTest" time="0.313"/>
+  <testcase name="emitEffect sends one-shot effect" classname="com.example.interbank.core.common.mvi.MviViewModelTest" time="0.02"/>
+  <testcase name="initial state is emitted correctly" classname="com.example.interbank.core.common.mvi.MviViewModelTest" time="0.003"/>
+  <testcase name="processIntent updates state via reducer" classname="com.example.interbank.core.common.mvi.MviViewModelTest" time="0.005"/>
+  <testcase name="reducer is pure - same inputs produce same output" classname="com.example.interbank.core.common.mvi.MviViewModelTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

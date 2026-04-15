@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:07:06.889Z" hostname="NTTD-YHFY9JHY0M" time="0.005">
+  <properties/>
+  <testcase name="SetLoading true sets isLoading to true" classname="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" time="0.001"/>
+  <testcase name="ShowErrorDialog sets showErrorDialog true and stores config" classname="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" time="0.001"/>
+  <testcase name="ClearError clears errorMessage, showErrorDialog, and errorDialogConfig" classname="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" time="0.0"/>
+  <testcase name="SetRefreshing false sets isRefreshing to false" classname="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" time="0.0"/>
+  <testcase name="SetAccounts sets accounts and clears loading, refreshing, and error state" classname="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" time="0.0"/>
+  <testcase name="SetInitialLoadError clears accounts, sets error message, clears loading" classname="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" time="0.0"/>
+  <testcase name="SetRefreshError clears accounts, sets error message, clears refreshing" classname="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" time="0.0"/>
+  <testcase name="SetRefreshing true sets isRefreshing to true" classname="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" time="0.001"/>
+  <testcase name="reducer is deterministic - same inputs always produce same output" classname="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" time="0.0"/>
+  <testcase name="SetLoading false sets isLoading to false" classname="com.example.interbank.feature.accounts.presentation.AccountsReducerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

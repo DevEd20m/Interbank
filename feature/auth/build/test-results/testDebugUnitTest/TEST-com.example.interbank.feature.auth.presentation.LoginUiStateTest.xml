@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.auth.presentation.LoginUiStateTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:26:13.914Z" hostname="NTTD-YHFY9JHY0M" time="0.0">
+  <properties/>
+  <testcase name="isSubmitEnabled returns false when password is cleared after both were filled" classname="com.example.interbank.feature.auth.presentation.LoginUiStateTest" time="0.0"/>
+  <testcase name="isSubmitEnabled returns false when username is cleared after both were filled" classname="com.example.interbank.feature.auth.presentation.LoginUiStateTest" time="0.0"/>
+  <testcase name="isSubmitEnabled is false when username is only whitespace" classname="com.example.interbank.feature.auth.presentation.LoginUiStateTest" time="0.0"/>
+  <testcase name="isSubmitEnabled is false when only password is filled" classname="com.example.interbank.feature.auth.presentation.LoginUiStateTest" time="0.0"/>
+  <testcase name="isSubmitEnabled is true when both fields have content" classname="com.example.interbank.feature.auth.presentation.LoginUiStateTest" time="0.0"/>
+  <testcase name="isSubmitEnabled is false when password is only whitespace" classname="com.example.interbank.feature.auth.presentation.LoginUiStateTest" time="0.0"/>
+  <testcase name="isSubmitEnabled is false when only username is filled" classname="com.example.interbank.feature.auth.presentation.LoginUiStateTest" time="0.0"/>
+  <testcase name="isSubmitEnabled is false when both fields are empty" classname="com.example.interbank.feature.auth.presentation.LoginUiStateTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

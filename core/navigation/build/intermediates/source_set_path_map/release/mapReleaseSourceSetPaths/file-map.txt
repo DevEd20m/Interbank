@@ -1,0 +1,16 @@
+com.example.interbank.core.navigation-core-runtime-2.2.0-0 /Users/jpradoas/.gradle/caches/8.13/transforms/015cce546fad5847d2b0c9a6bfcb1c07/transformed/core-runtime-2.2.0/res
+com.example.interbank.core.navigation-startup-runtime-1.1.1-1 /Users/jpradoas/.gradle/caches/8.13/transforms/0356733601b3986ed87e24456f425ed3/transformed/startup-runtime-1.1.1/res
+com.example.interbank.core.navigation-tracing-1.2.0-2 /Users/jpradoas/.gradle/caches/8.13/transforms/10d72f8eafe071a31f846e18ed8fe2fa/transformed/tracing-1.2.0/res
+com.example.interbank.core.navigation-lifecycle-runtime-2.6.2-3 /Users/jpradoas/.gradle/caches/8.13/transforms/3856d71d12c17b8655eb5bead1e315f8/transformed/lifecycle-runtime-2.6.2/res
+com.example.interbank.core.navigation-profileinstaller-1.3.0-4 /Users/jpradoas/.gradle/caches/8.13/transforms/4ebc6a3d6f2fa22a637c04d415b418b9/transformed/profileinstaller-1.3.0/res
+com.example.interbank.core.navigation-annotation-experimental-1.4.1-5 /Users/jpradoas/.gradle/caches/8.13/transforms/71b32e31a2f2c865de27fcef3d2a49d8/transformed/annotation-experimental-1.4.1/res
+com.example.interbank.core.navigation-core-ktx-1.17.0-6 /Users/jpradoas/.gradle/caches/8.13/transforms/7f8883039b17721b6ed2b39b27245b26/transformed/core-ktx-1.17.0/res
+com.example.interbank.core.navigation-core-viewtree-1.0.0-7 /Users/jpradoas/.gradle/caches/8.13/transforms/eb9b768c64815d63895115b9a6721969/transformed/core-viewtree-1.0.0/res
+com.example.interbank.core.navigation-core-1.17.0-8 /Users/jpradoas/.gradle/caches/8.13/transforms/f9f685fe745917c72b72e47e5c4b6e22/transformed/core-1.17.0/res
+com.example.interbank.core.navigation-pngs-9 /Users/jpradoas/AndroidStudioProjects/Interbank/core/navigation/build/generated/res/pngs/release
+com.example.interbank.core.navigation-resValues-10 /Users/jpradoas/AndroidStudioProjects/Interbank/core/navigation/build/generated/res/resValues/release
+com.example.interbank.core.navigation-mergeReleaseResources-11 /Users/jpradoas/AndroidStudioProjects/Interbank/core/navigation/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.example.interbank.core.navigation-mergeReleaseResources-12 /Users/jpradoas/AndroidStudioProjects/Interbank/core/navigation/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.example.interbank.core.navigation-release-13 /Users/jpradoas/AndroidStudioProjects/Interbank/core/navigation/build/intermediates/merged_res/release/mergeReleaseResources
+com.example.interbank.core.navigation-main-14 /Users/jpradoas/AndroidStudioProjects/Interbank/core/navigation/src/main/res
+com.example.interbank.core.navigation-release-15 /Users/jpradoas/AndroidStudioProjects/Interbank/core/navigation/src/release/res

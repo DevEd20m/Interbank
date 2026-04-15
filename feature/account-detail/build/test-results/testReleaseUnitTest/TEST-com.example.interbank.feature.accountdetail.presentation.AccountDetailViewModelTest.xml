@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:42:30.371Z" hostname="NTTD-YHFY9JHY0M" time="1.145">
+  <properties/>
+  <testcase name="LoadMovements success sets movements and clears loading" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.349"/>
+  <testcase name="RetryLoad clears error and re-dispatches LoadMovements" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.161"/>
+  <testcase name="account fields extracted from SavedStateHandle correctly" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.0"/>
+  <testcase name="validateSession - expired session does NOT call recordActivity" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.031"/>
+  <testcase name="ShareAccountInfo emits ShareText effect with all account fields" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.133"/>
+  <testcase name="RefreshMovements failure shows Aceptar error dialog" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.09"/>
+  <testcase name="RefreshMovements success updates movements list" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.065"/>
+  <testcase name="validateSession - valid session records activity and loads movements" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.081"/>
+  <testcase name="LoadMovements failure shows Reintentar error dialog" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.066"/>
+  <testcase name="validateSession - expired session emits NavigateToLogin" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.032"/>
+  <testcase name="DismissError clears error dialog state" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.038"/>
+  <testcase name="RefreshMovements ignored while isLoading" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailViewModelTest" time="0.097"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,57 @@
+package com.example.interbank.feature.accounts.domain
+
+import com.example.interbank.core.common.result.OperationResult
+import com.example.interbank.feature.accounts.data.AccountsRepository
+import io.mockk.coEvery
+import io.mockk.coVerify
+import io.mockk.mockk
+import kotlinx.coroutines.test.runTest
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+
+class RefreshAccountsUseCaseTest {
+
+    private lateinit var repository: AccountsRepository
+    private lateinit var useCase: RefreshAccountsUseCase
+
+    private val mockAccounts = listOf(
+        Account("ACC-001", "Cuenta Corriente", "1234567890", 5250.75, "PEN")
+    )
+
+    @Before
+    fun setup() {
+        repository = mockk()
+        useCase = RefreshAccountsUseCase(repository)
+    }
+
+    @Test
+    fun `invoke delegates to repository refreshAccounts`() = runTest {
+        coEvery { repository.refreshAccounts() } returns OperationResult.Success(mockAccounts)
+
+        useCase()
+
+        coVerify(exactly = 1) { repository.refreshAccounts() }
+    }
+
+    @Test
+    fun `invoke propagates Success result from repository`() = runTest {
+        coEvery { repository.refreshAccounts() } returns OperationResult.Success(mockAccounts)
+
+        val result = useCase()
+
+        assertTrue(result is OperationResult.Success)
+        assertEquals(mockAccounts, (result as OperationResult.Success).data)
+    }
+
+    @Test
+    fun `invoke propagates Error result from repository`() = runTest {
+        coEvery { repository.refreshAccounts() } returns OperationResult.Error("Timeout")
+
+        val result = useCase()
+
+        assertTrue(result is OperationResult.Error)
+        assertEquals("Timeout", (result as OperationResult.Error).message)
+    }
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.accountdetail.presentation.AccountDetailReducerTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:39:37.052Z" hostname="NTTD-YHFY9JHY0M" time="0.004">
+  <properties/>
+  <testcase name="SetLoading false clears isLoading" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailReducerTest" time="0.001"/>
+  <testcase name="SetRefreshError clears movements and refreshing, sets errorMessage" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailReducerTest" time="0.001"/>
+  <testcase name="SetLoadError clears movements and loading, sets errorMessage" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailReducerTest" time="0.0"/>
+  <testcase name="ShowErrorDialog sets showErrorDialog and config" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailReducerTest" time="0.001"/>
+  <testcase name="reducer is deterministic" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailReducerTest" time="0.0"/>
+  <testcase name="ClearError clears all error state" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailReducerTest" time="0.001"/>
+  <testcase name="SetMovements sets movements and clears all loading and error state" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailReducerTest" time="0.0"/>
+  <testcase name="SetRefreshing true sets isRefreshing" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailReducerTest" time="0.0"/>
+  <testcase name="SetLoading true sets isLoading" classname="com.example.interbank.feature.accountdetail.presentation.AccountDetailReducerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

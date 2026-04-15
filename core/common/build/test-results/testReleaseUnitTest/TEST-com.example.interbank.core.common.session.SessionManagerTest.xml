@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.core.common.session.SessionManagerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-04-15T01:32:30.041Z" hostname="NTTD-YHFY9JHY0M" time="0.001">
+  <properties/>
+  <testcase name="startSession resets a previously cleared session" classname="com.example.interbank.core.common.session.SessionManagerTest" time="0.0"/>
+  <testcase name="recordActivity does not help after session expires" classname="com.example.interbank.core.common.session.SessionManagerTest" time="0.0"/>
+  <testcase name="isSessionValid returns false after clearSession" classname="com.example.interbank.core.common.session.SessionManagerTest" time="0.0"/>
+  <testcase name="isSessionValid returns false after 2 minutes" classname="com.example.interbank.core.common.session.SessionManagerTest" time="0.0"/>
+  <testcase name="isSessionValid returns false when session was never started" classname="com.example.interbank.core.common.session.SessionManagerTest" time="0.0"/>
+  <testcase name="isSessionValid returns false at exactly 2 minutes boundary" classname="com.example.interbank.core.common.session.SessionManagerTest" time="0.0"/>
+  <testcase name="isSessionValid returns true within 2 minutes" classname="com.example.interbank.core.common.session.SessionManagerTest" time="0.0"/>
+  <testcase name="recordActivity updates timestamp and extends session" classname="com.example.interbank.core.common.session.SessionManagerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

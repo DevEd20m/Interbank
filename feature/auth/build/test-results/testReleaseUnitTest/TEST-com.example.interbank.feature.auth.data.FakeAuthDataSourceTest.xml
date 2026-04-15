@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.interbank.feature.auth.data.FakeAuthDataSourceTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-04-15T03:27:12.788Z" hostname="NTTD-YHFY9JHY0M" time="0.888">
+  <properties/>
+  <testcase name="login fails when password case is wrong" classname="com.example.interbank.feature.auth.data.FakeAuthDataSourceTest" time="0.673"/>
+  <testcase name="login fails with wrong password" classname="com.example.interbank.feature.auth.data.FakeAuthDataSourceTest" time="0.043"/>
+  <testcase name="login fails with empty credentials" classname="com.example.interbank.feature.auth.data.FakeAuthDataSourceTest" time="0.008"/>
+  <testcase name="login failure returns correct spanish error message" classname="com.example.interbank.feature.auth.data.FakeAuthDataSourceTest" time="0.004"/>
+  <testcase name="login succeeds with third valid pair - user123&amp; 123456" classname="com.example.interbank.feature.auth.data.FakeAuthDataSourceTest" time="0.007"/>
+  <testcase name="login fails when username case is wrong" classname="com.example.interbank.feature.auth.data.FakeAuthDataSourceTest" time="0.067"/>
+  <testcase name="login fails with wrong username" classname="com.example.interbank.feature.auth.data.FakeAuthDataSourceTest" time="0.006"/>
+  <testcase name="login succeeds with second valid pair - User@test TestPass_" classname="com.example.interbank.feature.auth.data.FakeAuthDataSourceTest" time="0.002"/>
+  <testcase name="login succeeds with first valid pair - userTest1 passTest1" classname="com.example.interbank.feature.auth.data.FakeAuthDataSourceTest" time="0.077"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
